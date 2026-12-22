@@ -1,15 +1,1 @@
-{
-  "name": "Échecs Hunter — Grimoire",
-  "short_name": "Échecs",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#f4ead4",
-  "theme_color": "#f4ead4",
-  "icons": [
-    { "src": "./icon-192-v2.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "./icon-512-v2.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "./icon-512-v2.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ]
-}
+{"name":"Huitième rangée","short_name":"8e rangée","description":"Apprendre les échecs, de 400 à plus de 2000 Elo","lang":"fr","start_url":"./","scope":"./","display":"standalone","background_color":"#111827","theme_color":"#1F2937","icons":[{"src":"icone-192.png","sizes":"192x192","type":"image/png"},{"src":"icone-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
