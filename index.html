@@ -26,10 +26,15 @@ select,input,textarea{min-height:44px;padding:8px 12px;border:2px solid var(--bo
 <style>
 header{background:var(--bg-card);border-bottom:1px solid var(--border)}header .w{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;padding-top:10px}
 .logo{font:800 20px Besley,Georgia,serif;color:var(--text-primary);text-decoration:none;display:flex;align-items:center;gap:10px}.logo img{border-radius:7px}
-nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-inline:-10px}nav a{flex:none;color:var(--text-primary);text-decoration:none;font-weight:600;padding:10px;min-height:44px;border-bottom:3px solid transparent}nav a[aria-current]{border-color:var(--accent);color:var(--accent)}nav a:hover{border-color:var(--text-secondary)}
+nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-inline:-10px}nav a{flex:none;color:var(--text-primary);text-decoration:none;font-weight:600;padding:10px;min-height:44px;border-bottom:3px solid transparent}nav a[aria-current]{border-color:var(--accent);color:var(--accent)}@media(hover:hover){nav a:not([aria-current]):hover{border-color:var(--text-secondary)}}
+html{scroll-padding-top:76px}header{position:sticky;top:0;z-index:20}
+.marque{display:flex;align-items:center;gap:14px;padding-bottom:8px}
+.auj{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border:2px solid var(--accent);border-radius:6px;color:var(--accent);font-weight:700;text-decoration:none;white-space:nowrap}.auj[aria-current]{background:var(--accent);color:var(--bg-main)}
+@media(max-width:699px){header,header .w{display:contents}.marque{position:sticky;top:0;z-index:20;justify-content:space-between;padding:8px 16px;background:var(--bg-card)}.logo{font-size:18px;line-height:1.15}header nav{margin:0;padding-inline:6px;background:var(--bg-card);border-bottom:1px solid var(--border)}}
+@media(max-width:699px) and (display-mode:standalone){.marque{padding-top:18px}}
 </style>
-<header><div class="w"><a class="logo" href="#jour"><img src="logo.svg" width="38" height="38" alt="">Huitième rangée</a>
-<nav id="nav" aria-label="Sections"><a href="#jour">Aujourd'hui</a><a href="#parcours">Parcours</a><a href="#tactique">Tactique</a><a href="#ouvertures">Ouvertures</a><a href="#finales">Finales</a><a href="#jouer">Jouer</a><a href="#analyse">Analyse</a><a href="#progres">Progrès</a></nav></div></header>
+<header><div class="w"><div class="marque"><a class="logo" href="#jour"><img src="logo.svg" width="38" height="38" alt="">Huitième rangée</a><a class="auj" href="#jour">Aujourd'hui</a></div>
+<nav id="nav" aria-label="Sections"><a href="#parcours">Parcours</a><a href="#tactique">Tactique</a><a href="#ouvertures">Ouvertures</a><a href="#finales">Finales</a><a href="#jouer">Jouer</a><a href="#analyse">Analyse</a><a href="#progres">Progrès</a></nav></div></header>
 <style>
 .stage{background:var(--bg-main);padding-block:16px 28px}.stage .w{display:grid;grid-template-columns:minmax(0,min(56%,calc(100svh - 130px))) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:start}
 .band{padding-block:32px 48px}
