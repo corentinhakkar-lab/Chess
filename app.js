@@ -285,7 +285,7 @@ async function analyser(c,moi,h,st){const v=++V,H=c.history({verbose:true}),F=[H
 /* ===== Navigation ===== */
 addEventListener("keydown",e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==="ArrowLeft")$("#av")?.click();if(e.key==="ArrowRight")$("#ap")?.click()});
 const route=()=>{V++;occupe=false;const h=location.hash.slice(1)||"jour",i=h.indexOf("-"),n=i<0?h:h.slice(0,i),a=i<0?"":h.slice(i+1),f=Object.hasOwn(VUES,n)?n:"jour";
-  const tab={lecon:"parcours",examen:"parcours",ouverture:"ouvertures",finale:"finales",revision:"tactique"}[f]||f;$$("#nav a").forEach(x=>x.getAttribute("href")==="#"+tab?(x.setAttribute("aria-current","page"),x.parentNode.scrollTo({left:x.offsetLeft-x.parentNode.offsetLeft-60})):x.removeAttribute("aria-current"));scrollTo(0,0);VUES[f](a)};
+  const tab={lecon:"parcours",examen:"parcours",ouverture:"ouvertures",finale:"finales",revision:"tactique"}[f]||f;$(".auj").toggleAttribute("aria-current",tab==="jour");if(tab==="jour"){$(".auj").setAttribute("aria-current","page");$("#nav").scrollLeft=0}$$("#nav a").forEach(x=>x.getAttribute("href")==="#"+tab?(x.setAttribute("aria-current","page"),x.parentNode.scrollTo({left:x.offsetLeft-x.parentNode.offsetLeft-60})):x.removeAttribute("aria-current"));scrollTo(0,0);VUES[f](a)};
 addEventListener("hashchange",route);
 chargement.then(()=>{route();synchro()},()=>{main.innerHTML='<section class="stage"><div class="w"><h1>Les problèmes n\'ont pas pu se charger. Recharge la page.</h1></div></section>'});
 }
